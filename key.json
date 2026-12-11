@@ -1,0 +1,22 @@
+{
+  "keys": {
+    "CCX-KEY-001": {
+      "used": false,
+      "used_by": null,
+      "device": null,
+      "used_at": null
+    },
+    "CCX-KEY-002": {
+      "used": false,
+      "used_by": null,
+      "device": null,
+      "used_at": null
+    },
+    "CCX-KEY-003": {
+      "used": false,
+      "used_by": null,
+      "device": null,
+      "used_at": null
+    }
+  }
+}
