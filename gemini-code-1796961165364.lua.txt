@@ -20,7 +20,7 @@ local SpeedRemote = Remotes and (Remotes:FindFirstChild("Speed") or Remotes:Find
 -- 1. ลิงก์ Raw ของ key.json ล่าสุด
 -- ==========================================
 local KEY_SYSTEM = {
-    RawJsonUrl = "https://raw.githubusercontent.com/wavewavee15-lang/Xugdsk/refs/heads/main/key.json?token=GHSAT0AAAAAAETZXC4GKUILXPN6JYWRQMUI2Y3OJHA",
+    RawJsonUrl = "https://raw.githubusercontent.com/wavewavee15-lang/NMX9D/refs/heads/main/key.json",
     Owner = "wavewavee15-lang",
     Repo = "Xugdsk",
     Path = "key.json",
